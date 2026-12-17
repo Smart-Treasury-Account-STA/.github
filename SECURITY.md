@@ -66,6 +66,9 @@ requiring all of them.
    - contracts: <https://github.com/Smart-Treasury-Account-STA/smart-contracts/security/advisories/new>
    - dApp or relayer: <https://github.com/Smart-Treasury-Account-STA/dApp/security/advisories/new>
    - SDK: <https://github.com/Smart-Treasury-Account-STA/sdk/security/advisories/new>
+
+   If a repository's form is not enabled, use the `smart-contracts` one for
+   any component; the report reaches the same maintainers.
 2. **Do not** open a public issue, pull request or discussion containing the
    details, and **do not** demonstrate on mainnet. Reproduce on testnet, in
    the contract test suite (`cargo test --workspace`), or on a throwaway
